@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="112" viewBox="0 0 980 112" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="14">
+  <rect width="980" height="112" rx="10" fill="#1e1e2e"/>
+  <line x1="20" y1="26" x2="960" y2="26" stroke="#45475a"/>
+  <text x="20" y="56" xml:space="preserve" fill="#6c7086">~/projects/web-shop (main<tspan fill="#f9e2af">*</tspan>)</text>
+  <text x="960" y="56" text-anchor="end" fill="#6c7086">claude-opus-5-5 · medium</text>
+  <text x="20" y="84" xml:space="preserve" fill="#6c7086">ctx <tspan fill="#89b4fa">━━</tspan>────── 18% / 1M (auto) · 12k↑ 3k↓ · Cache 91%</text>
+  <text x="960" y="84" text-anchor="end" xml:space="preserve"><tspan fill="#9399b2">5h </tspan><tspan fill="#a6e3a1">━</tspan><tspan fill="#585b70">───────────</tspan><tspan fill="#a6e3a1"> 9%</tspan><tspan fill="#6c7086"> 00:50   </tspan><tspan fill="#9399b2">Week </tspan><tspan fill="#a6e3a1">━━━</tspan><tspan fill="#585b70">─────────</tspan><tspan fill="#a6e3a1"> 28%</tspan><tspan fill="#6c7086"> Fr 12:00</tspan></text>
+</svg>
