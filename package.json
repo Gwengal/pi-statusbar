@@ -1,5 +1,5 @@
 {
-  "name": "pi-statusbar",
+  "name": "@gwengal/pi-statusbar",
   "version": "0.1.0",
   "description": "A compact, fast two-line footer for the Pi coding agent",
   "keywords": [

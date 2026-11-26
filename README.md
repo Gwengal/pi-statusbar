@@ -16,7 +16,7 @@ Works great with [pi-limits](https://github.com/Gwengal/pi-limits), which puts q
 ## Install
 
 ```sh
-pi install npm:pi-statusbar
+pi install npm:@gwengal/pi-statusbar
 ```
 
 ## Configuration
